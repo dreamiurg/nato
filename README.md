@@ -77,3 +77,7 @@ nato --list-alphabets
 ## License
 
 MIT
+
+---
+
+Made by [@dreamiurg](https://dreamiurg.net) in Seattle. If this saved you some time, you can [buy me a coffee](https://ko-fi.com/dreamiurg).
